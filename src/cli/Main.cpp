@@ -204,8 +204,8 @@ int main() {
 
         shader.useProgram();
 
-        glBindVertexArray(rectangleVertexArrayObject);
-        glDrawElements(GL_TRIANGLES, rectangleIndices.size(), GL_UNSIGNED_INT, nullptr);
+        glBindVertexArray(triangleVertexArrayObject);
+        glDrawElements(GL_TRIANGLES, triangleIndices.size(), GL_UNSIGNED_INT, nullptr);
 
         glfwSwapBuffers(window);
         glfwPollEvents();
