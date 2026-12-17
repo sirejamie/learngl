@@ -109,7 +109,7 @@ int main() {
         }
     });
 
-        int framebufferWidth;
+    int framebufferWidth;
     int framebufferHeight;
 
     glfwGetFramebufferSize(window, &framebufferWidth, &framebufferHeight);
